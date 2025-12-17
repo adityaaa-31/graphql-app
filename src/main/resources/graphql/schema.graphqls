@@ -1,0 +1,11 @@
+type User {
+    id: ID
+    name: String
+    email: String
+    age: Int
+}
+
+type Query {
+    getAllUsers: [User]
+    getUserById(id: ID!): User
+}
